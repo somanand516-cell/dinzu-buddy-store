@@ -22,7 +22,7 @@ my-pet/
 ```
 
 How to draw the pictures, which moods there are, and every setting in `pack.yaml` are explained in
-[SPRITE_PACKS.md](../SPRITE_PACKS.md). Try your pack in Dinzu first: put it in your packs folder
+[SPRITE_PACKS.md](SPRITE_PACKS.md). Try your pack in Dinzu first: put it in your packs folder
 (Settings → Pets → Open my packs folder) and pick it.
 
 ### pack.yaml for the Store
