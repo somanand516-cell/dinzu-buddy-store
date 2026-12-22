@@ -1,0 +1,13 @@
+name: Cloud Puff
+author: Dinzu
+credits: A soft little cloud, drawn in code for the Dinzu Store.
+license: CC BY 4.0
+description: A fluffy cloud that floats by your desk, with a cozy bedtime-story summary style.
+frame_size: 128
+fps: 8
+
+wear:
+  top: 0.3
+  eyes: 0.56
+  body: [0.18, 0.3, 0.64, 0.55]
+  face: 0.86

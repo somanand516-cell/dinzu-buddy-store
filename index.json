@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "cloud-puff",
+      "name": "Cloud Puff",
+      "author": "Dinzu",
+      "version": "1.0.0",
+      "description": "A fluffy cloud that floats by your desk, with a cozy bedtime-story summary style.",
+      "credits": "A soft little cloud, drawn in code for the Dinzu Store.",
+      "license": "CC BY 4.0",
+      "url": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/packs/cloud-puff-1.0.0.zip",
+      "sha256": "c96909196c677109406eb59c66e78a671c2c6941054601d6b885767284f1ddd6",
+      "size": 1051034,
+      "preview": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/previews/cloud-puff-1.0.0.png",
+      "preview_sha256": "5128240b316b81422621efdd315a518f466836491f8a3796a9dcf5d3d6807bd9",
+      "pet": true,
+      "style": "Cozy storyteller"
+    }
+  ],
+  "updated": "2026-12-22",
+  "signature": "aernS3RP8fmEXMl5B2E91rWa/sSqnIBe5CnS0HtqTHnybBo1Q4rFN07/mUG1Gyzw+q+JpMEeW7tkaF6MEEV5AQ=="
+}
