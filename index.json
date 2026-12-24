@@ -2,6 +2,40 @@
   "format": 1,
   "packs": [
     {
+      "id": "calm-and-kind",
+      "name": "Calm and kind",
+      "author": "Dinzu Buddy team",
+      "version": "1.0.0",
+      "description": "Gentle, mindful words. Soft hellos and kind reminders.",
+      "credits": "Made by the Dinzu Buddy team for the Dinzu Buddy Store",
+      "license": "CC BY 4.0",
+      "url": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/packs/calm-and-kind-1.0.0.zip",
+      "sha256": "0fed64841d3dbf43a03053f70a61efc4b680f9f4297f04522db38ef4bfaf61c7",
+      "size": 9485,
+      "preview": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/previews/calm-and-kind-1.0.0.png",
+      "preview_sha256": "e72aa28d3a94d3142152deb6dfa7a486011a13612a0e873ae60c12834f239994",
+      "pet": false,
+      "style": "",
+      "sayings": "Calm and kind"
+    },
+    {
+      "id": "candy-stripe",
+      "name": "Candy stripe",
+      "author": "Dinzu Buddy team",
+      "version": "1.0.0",
+      "description": "A pink, sweet bubble with a candy on top.",
+      "credits": "Made by the Dinzu Buddy team for the Dinzu Buddy Store",
+      "license": "CC BY 4.0",
+      "url": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/packs/candy-stripe-1.0.0.zip",
+      "sha256": "c051576c3e93e7eaa86bed859a400aff87f97c54c1ad66ec758055135a94ff67",
+      "size": 10908,
+      "preview": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/previews/candy-stripe-1.0.0.png",
+      "preview_sha256": "f83b71dc172222f0135b48d069582f2d67e4b06b22e11ab223c883df74385fe0",
+      "pet": false,
+      "style": "",
+      "bubble": "Candy stripe"
+    },
+    {
       "id": "cloud-puff",
       "name": "Cloud Puff",
       "author": "Dinzu",
@@ -16,8 +50,42 @@
       "preview_sha256": "5128240b316b81422621efdd315a518f466836491f8a3796a9dcf5d3d6807bd9",
       "pet": true,
       "style": "Cozy storyteller"
+    },
+    {
+      "id": "night-sky",
+      "name": "Night sky",
+      "author": "Dinzu Buddy team",
+      "version": "1.0.0",
+      "description": "A dark blue bubble with little stars. Easy on the eyes at night.",
+      "credits": "Made by the Dinzu Buddy team for the Dinzu Buddy Store",
+      "license": "CC BY 4.0",
+      "url": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/packs/night-sky-1.0.0.zip",
+      "sha256": "4f7796e11f7708382e57230f1610e0d6d70590c6c869a5ad8165458ca8f10f0a",
+      "size": 11586,
+      "preview": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/previews/night-sky-1.0.0.png",
+      "preview_sha256": "6f128be7656fc7d96dca599c1aab92688545eeb0b09a20cc0eb574483ed7c898",
+      "pet": false,
+      "style": "",
+      "bubble": "Night sky"
+    },
+    {
+      "id": "pirate-talk",
+      "name": "Pirate talk",
+      "author": "Dinzu Buddy team",
+      "version": "1.0.0",
+      "description": "Your pet talks like a friendly pirate. Arr!",
+      "credits": "Made by the Dinzu Buddy team for the Dinzu Buddy Store",
+      "license": "CC BY 4.0",
+      "url": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/packs/pirate-talk-1.0.0.zip",
+      "sha256": "1f1cc077fb1e0ff1d4387554bfe545dc9776d1b7d538390f7e74449064ef219f",
+      "size": 7220,
+      "preview": "https://raw.githubusercontent.com/somanand516-cell/dinzu-buddy-store/main/previews/pirate-talk-1.0.0.png",
+      "preview_sha256": "0174537cbe5a3f5942bbe5d8925d6578dd939ab12a478bcb0082bd949740eee2",
+      "pet": false,
+      "style": "",
+      "sayings": "Pirate talk"
     }
   ],
-  "updated": "2026-12-22",
-  "signature": "aernS3RP8fmEXMl5B2E91rWa/sSqnIBe5CnS0HtqTHnybBo1Q4rFN07/mUG1Gyzw+q+JpMEeW7tkaF6MEEV5AQ=="
+  "updated": "2026-12-24",
+  "signature": "PB/KAzy+WfHU17hpG9IAttN1VsDmi1Xgpskt3a5skdxaQhVPAfZYizAhB534BBWPEPKw+4NORCzUFUycZzIoBg=="
 }

@@ -1,0 +1,15 @@
+name: Night sky
+description: A dark blue bubble with little stars. Easy on the eyes at night.
+author: Dinzu Buddy team
+credits: Made by the Dinzu Buddy team for the Dinzu Buddy Store
+license: CC BY 4.0
+fill: ["#1F2A4D", "#2E3A66"]
+border: "#9FB0F0"
+text: "#F2F4FF"
+width: 2
+shape: round
+radius: 18
+sticker: "🌟"
+sticker_at: left
+extras: [stars]
+glow: "#9FB0F0"

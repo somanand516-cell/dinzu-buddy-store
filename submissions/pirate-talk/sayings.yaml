@@ -1,0 +1,37 @@
+name: Pirate talk
+description: Your pet talks like a friendly pirate. Arr!
+author: Dinzu Buddy team
+credits: Made by the Dinzu Buddy team for the Dinzu Buddy Store
+license: CC BY 4.0
+lines:
+  morning:
+    - "Ahoy, {name}! A fine morning to set sail."
+    - "Mornin', matey! The seas be calm today."
+  afternoon:
+    - "Ahoy, {name}! Halfway through the voyage!"
+    - "Afternoon, matey! Keep a steady course."
+  evening:
+    - "Evenin', {name}! Drop anchor soon."
+    - "The sun sets on the sea. Rest soon, matey!"
+  welcome:
+    - "Welcome aboard again, {name}!"
+    - "Ye be back! The ship missed ye."
+  night:
+    - "Late watch, {name}! Time to rest, matey."
+    - "Even pirates sleep. To yer hammock!"
+  cheering:
+    - "45 minutes of {what}! Shiver me timbers!"
+    - "Arr! 45 minutes of {what}. True treasure!"
+  party:
+    - "Weekly goal reached! Hoist the flags!"
+  focus_done:
+    - "Land ho! Focus done. Take a short break."
+  stretching:
+    - "50 minutes at the helm! Stretch yer legs?"
+    - "All hands! Time to stretch and drink water."
+  stretch_ok:
+    - "Heave ho! Reach high and roll yer shoulders."
+  hungry:
+    - "Lunch time, matey! Even pirates must eat."
+  worried:
+    - "Long voyage on the video seas. Rest yer eyes?"

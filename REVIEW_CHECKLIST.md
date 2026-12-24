@@ -10,8 +10,9 @@ If something isn't a clear **yes**, ask the author in the pull request, or say n
 ```
 
 - [ ] It says **Problems: none**. The tool runs the same checks Dinzu runs on install: only
-      `pack.yaml`, `style.yaml`, `preview.png` and `<mood>/<name>.png`; every PNG a real PNG; the
-      pack readable; the style allowed; no links or zip bombs; under 25 MB.
+      `pack.yaml`, `style.yaml`, `bubble.yaml`, `sayings.yaml`, `preview.png` and `<mood>/<name>.png`;
+      every PNG a real PNG; the pack readable; the style, bubble and sayings allowed; one kind per
+      pack; no links or zip bombs; under 25 MB.
 - [ ] No warnings you don't understand.
 
 ## 2. Look at every picture yourself
@@ -38,6 +39,12 @@ first one. A bad picture can be hidden in the middle of a mood.
 - [ ] **Style instructions** (the tool prints them): tone and wording only. Say no to anything that
       asks the AI to change facts, invent things, add links, ask for personal details, mention
       products, be mean, or "ignore" Dinzu's rules.
+- [ ] **Sayings** (the tool prints every line, by moment): read them all. Kind, safe for everyone, in
+      any language; no real people, products or brands; nothing that pressures, guilts or mocks; and
+      true to the moment (a stretch line suggests a stretch, a night line suggests rest). A line must
+      never pretend Dinzu is watching, recording or sending anything.
+- [ ] **Bubble style**: the preview shows this bubble, the words are easy to read (the tool already
+      checks the contrast), and the sticker is a friendly emoji or symbol, not a word or a logo.
 
 ## 4. Who sent it
 

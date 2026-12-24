@@ -1,0 +1,36 @@
+name: Calm and kind
+description: Gentle, mindful words. Soft hellos and kind reminders.
+author: Dinzu Buddy team
+credits: Made by the Dinzu Buddy team for the Dinzu Buddy Store
+license: CC BY 4.0
+lines:
+  morning:
+    - "Good morning, {name}. One calm step at a time."
+    - "A fresh start, {name}. Breathe in, begin."
+  afternoon:
+    - "Good afternoon, {name}. You're doing fine."
+    - "Halfway there. Be gentle with yourself."
+  evening:
+    - "Good evening, {name}. Slow down a little."
+    - "The day is winding down. Well done."
+  welcome:
+    - "Welcome back, {name}. Take your time."
+  night:
+    - "It's late, {name}. Rest is part of the work."
+    - "Your work can wait until morning. Sleep well."
+  cheering:
+    - "45 calm minutes of {what}. Lovely focus."
+    - "45 minutes of {what}. Steady and strong."
+  party:
+    - "Weekly goal reached. Be proud of yourself."
+  focus_done:
+    - "Focus done. Breathe, and rest for 5 minutes."
+  stretching:
+    - "50 minutes. Shoulders down, a slow stretch?"
+    - "Time to move a little and sip some water."
+  stretch_ok:
+    - "Slowly stand, stretch, and breathe out."
+  hungry:
+    - "A kind reminder: time to eat something."
+  worried:
+    - "Lots of scrolling. A quiet break, {name}?"

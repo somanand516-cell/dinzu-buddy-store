@@ -1,0 +1,15 @@
+name: Candy stripe
+description: A pink, sweet bubble with a candy on top.
+author: Dinzu Buddy team
+credits: Made by the Dinzu Buddy team for the Dinzu Buddy Store
+license: CC BY 4.0
+fill: ["#FFF3F8", "#FFE0EE"]
+border: "#E0559A"
+text: "#4A1E36"
+width: 2.5
+shape: corners
+corners: [18, 18, 18, 6]
+pen: dash
+sticker: "🍬"
+sticker_at: right
+tail: point
